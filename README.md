@@ -144,6 +144,14 @@ The campaign researched 27 businesses and identified 5 qualified prospects. Unce
 - **Connected assistants:** retrieve bounded workflow, inbox or calendar information without switching tools.
 - **Knowledge and advisory work:** retrieve relevant context, request specialist assistance, and work through text or voice.
 
+## 🎬 Video Demonstration
+
+Watch Luna's core capabilities, including conversational AI, voice interaction, model selection, coding assistance, productivity management, and n8n workflow orchestration.
+
+[![Luna Video Demonstration](https://img.youtube.com/vi/j3o-n6v4zq4/maxresdefault.jpg)](https://youtu.be/j3o-n6v4zq4)
+
+*Click the thumbnail to watch the demonstration.*
+
 ## Testing and validation
 
 - 87 Python regression passes and five fingerprint-matched browser passes.
