@@ -4,6 +4,12 @@ Luna is a privately developed AI assistant and workflow orchestration system des
 
 This repository is a technical case study demonstrating the system's architecture, validated capabilities and a practical business automation use case. The implementation is private; this is not an open-source software distribution.
 
+## System overview
+
+Luna's dedicated Work workspace provides a centralized interface for AI interaction, workflow execution, specialist agents, provider selection, and system monitoring.
+
+![Luna Work Dashboard](luna-work-dashboard.png)
+
 ## The problem
 
 AI chat interfaces can answer questions, but operational work often requires separate tools for managing tasks, accessing information, running workflows and reviewing results. Moving between these applications creates additional manual steps, while executing AI-generated actions without validation or approval can introduce risk.
@@ -31,6 +37,38 @@ A lead-generation campaign illustrates how this works: Luna takes a campaign req
 | Human-in-the-loop controls | Action previews, approval/cancellation, authentication, emergency stop and controlled recovery. |
 
 Capabilities are described within the paths exercised in development and owner acceptance; coverage varies by feature.
+
+## Interface and capabilities showcase
+
+### Conversational AI
+
+A dedicated conversational interface for general AI assistance, persistent context, and natural-language interaction.
+
+![Luna Chat Interface](luna-chat-interface.png)
+
+### Voice interaction
+
+Local speech recognition and speech synthesis enable voice-based interaction across Chat and Work modes.
+
+<p align="center">
+  <img src="luna-voice-interface-chat.png" width="65%" alt="Luna Chat Voice Interface">
+  <img src="luna-voice-interface-work.png" width="30%" alt="Luna Work Voice Interface">
+</p>
+
+### Multi-provider AI and specialist orchestration
+
+Luna supports multiple AI providers and registered specialist agents for task-specific assistance.
+
+- Groq
+- Google Gemini
+- Ollama
+- 17 registered specialist agents
+- Automatic and manual provider selection
+
+<p align="center">
+  <img src="luna-model-selection.png" width="48%" alt="AI Provider Selection">
+  <img src="luna-live-agents.png" width="48%" alt="Registered Specialist Agents">
+</p>
 
 ## Technical stack
 
@@ -89,6 +127,16 @@ Example:
 
 The external workflow performs the research; Luna handles coordination, approval, status and delivery. The requested lead count is a maximum, not a promise. Zero qualified leads and manual review are valid outcomes. The case study does not involve cold outreach or automatically contacting prospects.
 
+### Campaign execution result
+
+The following example demonstrates an approval-controlled lead generation campaign, structured result delivery, qualification reporting, and downloadable Excel output.
+
+<p align="center">
+  <img src="luna-campaign-result.png" width="75%" alt="Luna Lead Generation Campaign Result">
+</p>
+
+The campaign researched 27 businesses and identified 5 qualified prospects. Uncertain candidates were retained for further review rather than automatically qualified. No prospects were contacted.
+
 ## Practical use cases
 
 - **Sales research:** initiate approved prospect research and review a structured campaign report.
@@ -97,8 +145,6 @@ The external workflow performs the research; Luna handles coordination, approval
 - **Knowledge and advisory work:** retrieve relevant context, request specialist assistance, and work through text or voice.
 
 ## Testing and validation
-
-Phase 3 was owner-accepted on 14 December 2026 within its verified scope. Retained release evidence includes:
 
 - 87 Python regression passes and five fingerprint-matched browser passes.
 - 40 targeted passes for the repaired Work Mode specialist-voice routing.
@@ -120,8 +166,6 @@ The latest full private runtime source was not independently audited against the
 - Improve and validate native attachment input and controlled screen-vision flows.
 - Broaden sustained workload, provider failure, cancellation and recovery testing.
 - Refine automation lifecycle support beyond the demonstrated lead-specific workflow.
-
-Further development and commercial distribution are deferred; no Phase 4 launch is represented here.
 
 ## Security and intellectual property
 
